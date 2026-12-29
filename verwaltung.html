@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beitragsmappe verwalten</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="start.css">
+</head>
+<body class="verwaltung">
+<h1>Beitragsmappe verwalten</h1>
+<form id="auf">
+  <label for="alt">Aktuelles Passwort</label>
+  <div class="pw"><input id="alt" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" required><button type="button" data-zeigen="alt">Anzeigen</button></div>
+  <button class="haupt" id="aufknopf">Öffnen</button>
+  <p class="fehler" id="auffehler" role="alert"></p>
+</form>
+<div id="bereich" hidden>
+  <h2>Passwort ändern</h2>
+  <p>Leer lassen, wenn das Passwort gleich bleiben soll. Mindestens 12 Zeichen.</p>
+  <label for="neu">Neues Passwort</label>
+  <div class="pw"><input id="neu" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></div>
+  <p style="margin-top:12px"><button type="button" class="neben" id="vorschlag">Sicheres Passwort vorschlagen</button></p>
+
+  <h2>Texte und Beträge</h2>
+  <p>Nur zwischen den Anführungszeichen und bei den Zahlen ändern.</p>
+  <textarea id="daten" aria-label="Texte und Beträge" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false"></textarea>
+
+  <h2>Bilder</h2>
+  <p>Neue Bilder am besten quadratisch und mindestens 800 x 800 Pixel.</p>
+  <div class="bilder" id="bilder"></div>
+  <button type="button" class="neben" id="dazu">Weiteres Bild hinzufügen</button>
+  <input type="file" id="datei" accept="image/*" hidden>
+
+  <h2>Speichern</h2>
+  <p>Erstellt die Datei <strong>mappe.dat</strong>. Lade sie danach bei GitHub hoch, dann ist die Änderung online.</p>
+  <button class="haupt" type="button" id="erstellen">mappe.dat erstellen</button>
+  <p class="fehler" id="meldung" role="alert"></p>
+</div>
+<script src="schutz.js"></script>
+<script src="verwaltung.js"></script>
+</body>
+</html>

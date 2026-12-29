@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Beitragsmappe</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#ffffff">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Beitragsmappe">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="start.css" id="startdesign">
+</head>
+<body class="anmeldung">
+<form id="anmeldung" hidden>
+  <h1>Beitragsmappe</h1>
+  <input class="weg" type="text" name="username" autocomplete="username" value="Beitragsmappe" readonly tabindex="-1" aria-hidden="true">
+  <label for="passwort">Passwort</label>
+  <div class="pw">
+    <input id="passwort" name="password" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" required>
+    <button type="button" id="zeigen">Anzeigen</button>
+  </div>
+  <button class="haupt" id="oeffnen">Öffnen</button>
+  <p class="fehler" id="fehler" role="alert"></p>
+</form>
+<noscript>Bitte JavaScript einschalten.</noscript>
+<script src="schutz.js"></script>
+<script src="start.js"></script>
+</body>
+</html>
